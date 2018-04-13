@@ -4,8 +4,8 @@ The following page contains configurations details of Azure Resource Manager clo
 
 The plugins supports the following types of credentials:
 
-* Managed Service Identity
-* Service Principal
+* [Managed Service Identity](https://docs.microsoft.com/en-us/azure/active-directory/managed-service-identity/overview)
+* [Service Principal](https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-create-service-principal-portal)
 
 # Cloud Images
 
