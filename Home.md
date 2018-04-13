@@ -1,0 +1,26 @@
+The following page contains configurations details of Azure Resource Manager cloud profiles.
+
+# Credentials
+
+The plugins supports the following types of credentials:
+
+* Managed Service Identity
+* Service Principal
+
+# Cloud Images
+
+## Deployment Types
+
+It is possible to use the following deployment types:
+
+* **Specific resource group** - managed deployment, which allows to deploy cloud build agent into specific Azure resource group. In this case specified credentials should provide the **Contributor** role for this resource group.
+* **New resource group** - managed deployment, which allows to create a dedicated resource group per each cloud build agent. In this case credentials should provide the **Contributor** role for entire subscription.
+* **Use existing virtual machine** - unmanaged type, which allows to start/stop a virtual machine machine on-demand. Note that you need to manually [configure it](https://github.com/JetBrains/teamcity-azure-agent#teamcity-starts-virtual-machine-instance-but-agent-is-unauthorized) to use automatic authorization.
+
+## Image Types
+
+The plugin supports the following types of images for managed deployments:
+* Container - allows creating new cloud build agents by using docker containers on top of Azure Container Instances.
+* Image - allows creating new cloud build agents by using generalized Azure VM Images.
+* Template - allows creating new cloud build agents by using custom Azure Resource Manager templates.
+* VHD - allows creating new cloud build agents by using generalized VHD images to start VMs.
