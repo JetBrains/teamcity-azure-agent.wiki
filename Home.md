@@ -23,4 +23,4 @@ The plugin supports the following types of images for managed deployments:
 * [Container](Container-Image) - allows creating new cloud build agents by using docker containers on top of Azure Container Instances.
 * [Image](Managed-Image) - allows creating new cloud build agents by using managed VM Images.
 * [Template](Template-Image) - allows creating new cloud build agents by using custom Azure Resource Manager templates.
-* VHD - allows creating new cloud build agents by using generalized VHD images to start VMs.
+* [VHD](VHD-Image) - allows creating new cloud build agents by using generalized VHD images to start VMs.
