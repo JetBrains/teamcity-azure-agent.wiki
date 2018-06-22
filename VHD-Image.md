@@ -4,7 +4,7 @@ This image type allows creating new TeamCity cloud build agents by using VHD ima
 
 While starting TeamCity will allocated VHD disk for the cloud build agents in the `vhds` containers of storage account where was placed source VHD image.
 
-To use it you need to create a new [Linux](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/) or [Windows](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/) VM with VHD disk, install required build tools and [TeamCity build agent](https://confluence.jetbrains.com/display/TCDL/Setting+up+and+Running+Additional+Build+Agents) on it, generalize and capture managed image from it.
+To use VHD image type you need to create a new [Linux](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/) or [Windows](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/) VM with VHD disk, install required build tools and [TeamCity build agent](https://confluence.jetbrains.com/display/TCDL/Setting+up+and+Running+Additional+Build+Agents) on it. Then follow instructions to generalize and capture VHD from it for [Linux](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/capture-image) and [Windows](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/sa-copy-generalized) machines.
 
 **Hint**: after installing TeamCity build agent, set `serverUrl` pointing to your TeamCity server URL in [buildagent.properties](https://confluence.jetbrains.com/display/TCDL/Build+Agent+Configuration) file, start and let TeamCity build agent to update it's distribution and the list of tools and plugins. It will improve initial agent startup time.
 
