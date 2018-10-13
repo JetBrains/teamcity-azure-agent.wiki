@@ -4,6 +4,10 @@ This image type allows creating new TeamCity cloud build agents by using docker 
 
 You could use any docker images which are based on [jetbrains/teamcity-agent](https://hub.docker.com/r/jetbrains/teamcity-agent/) or [jetbrains/minimal-agent](https://hub.docker.com/r/jetbrains/teamcity-minimal-agent/) docker images.
 
-**Hint**: specify Azure storage account v1 to use Azure Files to store TeamCity build agent plugins and tools. It will significantly improve startup time of cloud build agent after the first run.
+**Hint**: specify Azure storage account to use Azure Files to store TeamCity build agent plugins and tools. It will significantly improve startup time of cloud build agent after the first run.
 
-**Note**: Azure Files could be used only for [Linux containers](https://docs.microsoft.com/en-us/azure/container-instances/container-instances-quotas). You could leave your feedback about ACI in the [following forum](https://aka.ms/aci/feedback).
+**Notes**:
+
+1. Azure container instances are available in the few Azure regions with some limitations. See [details there](https://docs.microsoft.com/en-us/azure/container-instances/container-instances-quotas#region-availability).
+
+2. Azure Files is available only for Standard storage accounts and could be used only for [Linux containers](https://docs.microsoft.com/en-us/azure/container-instances/container-instances-quotas). You could leave your feedback about ACI in the [following forum](https://aka.ms/aci/feedback).
