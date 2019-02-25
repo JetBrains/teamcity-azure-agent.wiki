@@ -15,7 +15,7 @@ It is possible to use the following deployment types:
 
 * **Specific resource group** - managed deployment, which allows to deploy cloud build agent into specific Azure resource group. In this case specified credentials should provide the **Contributor** role for this resource group.
 * **New resource group** - managed deployment, which allows to create a dedicated resource group per each cloud build agent. In this case credentials should provide the **Contributor** role for entire subscription.
-* **Use existing virtual machine** - unmanaged type, which allows to start/stop a virtual machine machine on-demand. Note that you need to manually [configure it](https://github.com/JetBrains/teamcity-azure-agent#teamcity-starts-virtual-machine-instance-but-agent-is-unauthorized) to use automatic authorization.
+* **Use existing virtual machine** - unmanaged type (**not recommended**), which allows to start/stop a virtual machine machine with **one build agent** on-demand. Note that you need to manually [configure it](https://github.com/JetBrains/teamcity-azure-agent#teamcity-starts-virtual-machine-instance-but-agent-is-unauthorized) to use automatic authorization.
 
 ## Image Types
 
