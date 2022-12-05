@@ -11,3 +11,5 @@ You could use any docker images which are based on [jetbrains/teamcity-agent](ht
 1. Azure container instances are available in the few Azure regions with some limitations. See [details there](https://docs.microsoft.com/en-us/azure/container-instances/container-instances-quotas#region-availability).
 
 2. Azure Files is available only for Standard storage accounts and could be used only for [Linux containers](https://docs.microsoft.com/en-us/azure/container-instances/container-instances-quotas). You could leave your feedback about ACI in the [following forum](https://aka.ms/aci/feedback).
+
+3. Azure windows container instances are not supported, while TeamCity requires Virtual Network to work with Agents, and Virtual Networks aren't supported by Azure for Windows images. See [details here](https://learn.microsoft.com/en-us/azure/container-instances/container-instances-virtual-network-concepts#other-limitations).
