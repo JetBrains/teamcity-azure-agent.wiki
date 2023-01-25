@@ -1,4 +1,4 @@
-This image type allows creating new TeamCity cloud build agents by using docker images on top of Azure Container Instances. It supports both Windows and Linux image types.
+This image type allows creating new TeamCity cloud build agents by using docker images on top of Azure Container Instances.
 
 ![Container Image](https://plugins.jetbrains.com/files/9260/screenshot_17977.png)
 
@@ -12,4 +12,4 @@ You could use any docker images which are based on [jetbrains/teamcity-agent](ht
 
 2. Azure Files is available only for Standard storage accounts and could be used only for [Linux containers](https://docs.microsoft.com/en-us/azure/container-instances/container-instances-quotas). You could leave your feedback about ACI in the [following forum](https://aka.ms/aci/feedback).
 
-3. Azure windows container instances are not supported, while TeamCity requires Virtual Network to work with Agents, and Virtual Networks aren't supported by Azure for Windows images. See [details here](https://learn.microsoft.com/en-us/azure/container-instances/container-instances-virtual-network-concepts#other-limitations).
+3. Azure Windows container instances are not supported, as TeamCity requires Virtual Network to work with Agents, and Virtual Networks aren't supported by Azure for Windows images. See [details here](https://learn.microsoft.com/en-us/azure/container-instances/container-instances-virtual-network-concepts#other-limitations).
